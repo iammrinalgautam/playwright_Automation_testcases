@@ -1,0 +1,12 @@
+{
+  "name": "playwright-login-assignment",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "playwright test",
+    "test:report": "playwright test --reporter=html"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "typescript": "^4.0.0"
+  }
+}
